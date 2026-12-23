@@ -8,7 +8,7 @@ A mechanical cam converts distance travelled into a steering sequence. The rear 
 
 | Top view · shaft layout | Side view · cam and follower |
 |:---:|:---:|
-| ![Perforated chassis with the front wheel on the left and rear axle on the right](https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/17e6c4967d28df93e512d003b392735e14543211/plan.png) | ![Front fork and follower to the left of the cam](https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/17e6c4967d28df93e512d003b392735e14543211/drive.png) |
+| <img src="https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/17e6c4967d28df93e512d003b392735e14543211/plan.png" width="600" alt="Perforated chassis with the front wheel on the left and rear axle on the right"> | <img src="https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/17e6c4967d28df93e512d003b392735e14543211/drive.png" width="600" alt="Front fork and follower to the left of the cam"> |
 
 *Screenshots from SOLIDWORKS 2024. The assembly shows the mechanical chassis only. The top view shows how the shafts span the frame. In the side view, the follower meets the left edge of the cam.*
 
