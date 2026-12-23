@@ -4,11 +4,11 @@
 
 A mechanical cam converts distance travelled into a steering sequence. The rear wheel drives the cam through a 40:1 gear reduction. Changing the cam profile lets the car follow a different course while keeping the same gears.
 
-![SOLIDWORKS 2024 showing the complete chassis, cam drive and rear axle](assembly.png)
+![SOLIDWORKS 2024 showing the complete chassis, cam drive and rear axle](https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/2ef93ef8041c2bcb1b50f32a95872e9654f07111/assembly.png)
 
 | Top view · shaft layout | Side view · cam and follower |
 |:---:|:---:|
-| ![Perforated chassis with the front wheel on the left and rear axle on the right](plan.png) | ![Front fork and follower to the left of the cam](drive.png) |
+| ![Perforated chassis with the front wheel on the left and rear axle on the right](https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/2ef93ef8041c2bcb1b50f32a95872e9654f07111/plan.png) | ![Front fork and follower to the left of the cam](https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/2ef93ef8041c2bcb1b50f32a95872e9654f07111/drive.png) |
 
 *Screenshots from SOLIDWORKS 2024. The assembly shows the mechanical chassis only. The top view shows how the shafts span the frame. In the side view, the follower meets the left edge of the cam.*
 
